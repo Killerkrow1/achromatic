@@ -12,7 +12,7 @@ import net.minecraft.util.Identifier;
 public class ModItems {
 
     public static final Item BASE_LENS = registerItem("base_lens",
-            new SpyglassItem(new FabricItemSettings().maxCount(1)));
+            new BaseLens(new FabricItemSettings().maxCount(1)));
 
     public static final Item SLIGHTLY_BLURRED_LENS = registerItem("slightly_blurred_lens",
             new SlightlyBlurredLens(new FabricItemSettings().maxCount(1)));

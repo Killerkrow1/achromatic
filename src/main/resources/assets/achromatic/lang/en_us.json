@@ -12,13 +12,13 @@
   "tooltip.achromatic.spiderlens.tooltip": "Taken straight from a spider's eye!",
   "tooltip.achromatic.partylens.tooltip": "WOOOO! PARTY TIME!",
   "tooltip.achromatic.nineteenlens.tooltip": "It gives me vibes from the old era.",
-  "tooltip.achromatic.invertedlens.tooltip": "¿uʍop ǝpᴉsdn ƃuᴉɥʇʎɹǝʌǝ sᴉ ʎɥM",
+  "tooltip.achromatic.invertedlens.tooltip": "It's all so different...",
   "tooltip.achromatic.greenlens.tooltip": "Your elemental power is... GREEN",
   "tooltip.achromatic.colorless.tooltip": "It's so... dull",
   "tooltip.achromatic.colorfullens.tooltip": "Shapes and colors :0",
   "tooltip.achromatic.chromaticlens.tooltip": "Wow it's a bit hard to see.",
   "tooltip.achromatic.sketchylens.tooltip": "It's... I don't want to use it.",
-  "tooltip.achromatic.reversallens.tooltip": "Lets go, rewind time.",
+  "tooltip.achromatic.reversallens.tooltip": "¿uʍop ǝpᴉsdn ƃuᴉɥʇʎɹǝʌǝ sᴉ ʎɥM\"",
   "tooltip.achromatic.olderlens.tooltip": "Oh my it's quite old.",
   "tooltip.achromatic.notchlens.tooltip": "An old era.",
   "itemgroup.achromatic": "Achromatic",
@@ -38,7 +38,7 @@
   "item.achromatic.green_lens": "Green Lens",
   "item.achromatic.inverted_lens": "Inverted Lens",
   "item.achromatic.notch_lens": "Notch Lens",
-  "item.achromatic.nineteen_lens": "Nineteen Lens",
+  "item.achromatic.nineteen_lens": "1900's Lens",
   "item.achromatic.sketchy_lens": "Sketchy Lens",
   "item.achromatic.glitchy_lens": "Glitchy Lens",
   "item.achromatic.oldey_lens": "Oldey Lens",
@@ -66,5 +66,6 @@
   "effect.achromatic.oldey": "Under the Len's influence!",
   "effect.achromatic.weird": "Under the Len's influence!",
   "effect.achromatic.spider": "Under the Len's influence!",
-  "effect.achromatic.party": "Under the Len's influence!"
+  "effect.achromatic.party": "Under the Len's influence!",
+  "tooltip.achromatic.baselens.tooltip": "Used to create the other lens, and open your eyes!"
 }
