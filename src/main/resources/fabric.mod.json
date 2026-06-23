@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "achromatic",
+	"version": "${version}",
+	"name": "Achromatic",
+	"description": "This is a mod that adds 22 new lens.",
+	"authors": [
+		"Killerkrow - Dev"
+	],
+	"contact": {
+		"homepage": "https://kkrow.carrd.ci",
+		"sources": "https://github.com/killerkrow1/achromatic"
+	},
+	"license": "MIT",
+	"icon": "assets/achromatic/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.killerkrow.achromatic.Achromatic"
+		],
+		"fabric-datagen": [
+			"net.killerkrow.achromatic.AchromaticDataGenerator"
+		]
+	},
+	"mixins": [
+		"achromatic.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

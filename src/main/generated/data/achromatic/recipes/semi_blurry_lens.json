@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "achromatic:base_lens"
+    },
+    "N": {
+      "item": "minecraft:sand"
+    }
+  },
+  "pattern": [
+    " N ",
+    " B ",
+    "N  "
+  ],
+  "result": {
+    "item": "achromatic:semi_blurry_lens"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "achromatic:base_lens"
+    },
+    "S": {
+      "item": "minecraft:red_dye"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SBS",
+    "SSS"
+  ],
+  "result": {
+    "item": "achromatic:colorful_lens"
+  },
+  "show_notification": true
+}

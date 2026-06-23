@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:spyglass"
+    },
+    "N": {
+      "item": "minecraft:sand"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    " S ",
+    " AS",
+    "N  "
+  ],
+  "result": {
+    "item": "achromatic:base_lens"
+  },
+  "show_notification": true
+}

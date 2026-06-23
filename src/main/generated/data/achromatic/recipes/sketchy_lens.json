@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "achromatic:base_lens"
+    },
+    "S": {
+      "item": "minecraft:paper"
+    }
+  },
+  "pattern": [
+    " S ",
+    " BS",
+    "S  "
+  ],
+  "result": {
+    "item": "achromatic:sketchy_lens"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "achromatic:base_lens"
+    },
+    "S": {
+      "item": "minecraft:stone_brick_slab"
+    }
+  },
+  "pattern": [
+    " S ",
+    " BS",
+    "S  "
+  ],
+  "result": {
+    "item": "achromatic:esoteric_lens"
+  },
+  "show_notification": true
+}

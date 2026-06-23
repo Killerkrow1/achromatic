@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "achromatic:base_lens"
+    },
+    "N": {
+      "item": "minecraft:sand"
+    },
+    "S": {
+      "item": "minecraft:gravel"
+    }
+  },
+  "pattern": [
+    " S ",
+    " BS",
+    "N  "
+  ],
+  "result": {
+    "item": "achromatic:older_lens"
+  },
+  "show_notification": true
+}

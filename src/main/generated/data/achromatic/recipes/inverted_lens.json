@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "achromatic:base_lens"
+    },
+    "N": {
+      "item": "minecraft:clock"
+    },
+    "S": {
+      "item": "minecraft:compass"
+    }
+  },
+  "pattern": [
+    " S ",
+    " BS",
+    "N  "
+  ],
+  "result": {
+    "item": "achromatic:inverted_lens"
+  },
+  "show_notification": true
+}
